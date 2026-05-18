@@ -30,6 +30,15 @@ Repositório:
 
 Status: concluído
 
+### 2. Predict IT
+
+Projeto end-to-end de Data Science para previsão de falhas em servidores, utilizando Regressão Logística, redes neurais e análise de grafos com PageRank para priorização de componentes críticos e antecipação de incidentes.
+
+Repositório:
+[github.com/ludsq/predict_IT](https://github.com/ludsq/predict_IT)
+
+Status: concluído
+
 ### Próximos projetos
 
 Os próximos repositórios serão adicionados aqui conforme forem iniciados e publicados.
